@@ -505,6 +505,10 @@
 
   "message.ssc_xu_addon.special_form.unfinish": ["The item in your hand could transform your current form, but that form does not yet exist in this world. Perhaps you could try again after a future update."],
 
+  "item.ssc_xu_addon.super_morphscale_core": [
+    "Super Morphscale Core"
+  ],
+
   "text.ssc_xu_addon.config.title": "SSC Xu Addon - Config",
   "text.autoconfig.ssc_xu_addon_custom.title": "SSC Xu Addon - Player Custom Config",
   "text.autoconfig.ssc_xu_addon_custom.option.enableFakeBlindPower": "Enable Power Blindness Effect",

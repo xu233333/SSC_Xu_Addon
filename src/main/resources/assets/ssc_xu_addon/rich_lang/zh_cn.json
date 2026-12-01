@@ -495,6 +495,10 @@
 
   "message.ssc_xu_addon.special_form.unfinish": ["你手上的物品能让你当前的形态变化，不过这个世界上还没有那个形态，或许可以等一下之后的更新后再来试试。"],
 
+  "item.ssc_xu_addon.super_morphscale_core": [
+    "超级塑形核心"
+  ],
+
   "text.ssc_xu_addon.config.title": "SSC Xu Addon - 配置",
   "text.autoconfig.ssc_xu_addon_custom.title": "SSC Xu Addon - 玩家自定义配置",
   "text.autoconfig.ssc_xu_addon_custom.option.enableFakeBlindPower": "启用 Power 失明效果",

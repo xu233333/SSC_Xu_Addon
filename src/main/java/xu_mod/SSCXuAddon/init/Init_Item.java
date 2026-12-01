@@ -14,6 +14,8 @@ import net.minecraft.registry.Registry;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
 import net.minecraft.util.Identifier;
+import net.minecraft.util.Rarity;
+import net.onixary.shapeShifterCurseFabric.items.tools.SuperMorphScaleCore;
 import net.onixary.shapeShifterCurseFabric.util.EnchantmentUtils;
 import xu_mod.SSCXuAddon.SSCXuAddon;
 import xu_mod.SSCXuAddon.data.item.*;
@@ -78,6 +80,9 @@ public class Init_Item {
     public static final Item CHARM_OF_BLOOD_THIRST = register("charm_of_blood_thirst", new TrinketWithToolTip(new Item.Settings().maxCount(1), Text.translatable("item.ssc_xu_addon.charm_of_blood_thirst.tooltip").formatted(Formatting.YELLOW)));
     public static final Item SHIELD_RING = register("shield_ring", new ShieldRing(new Item.Settings().maxCount(1)));
 
+    // 超级塑形核心迁移至拓展 我只需加个Proxy就能用(用主Mod的NameSpace不太好)
+    public static final Item SUPER_MORPHSCALE_CORE = register("super_morphscale_core", new SuperMorphScaleCore(new Item.Settings().maxDamage(64 * SuperMorphScaleCore.damagePerItem).rarity(Rarity.EPIC)));
+
     // 单独画一个 Icon 没有灵感 还是用魔法海螺作为 Icon 或者之后我重绘神圣金苹果(不是太好看 我觉得现在的图标就魔法海螺好看点)或整点什么终极物品后再换吧
     public static final ItemGroup SSC_XU_ADDON_GROUP = FabricItemGroup.builder()
             .icon(() -> new ItemStack(MAGIC_CONCH))
@@ -112,6 +117,7 @@ public class Init_Item {
                 entries.add(STABLE_HOLY_APPLE);
                 entries.add(SUPER_HOLY_APPLE);
                 entries.add(FORM_STORE_STONE);
+                entries.add(SUPER_MORPHSCALE_CORE);
 
                 entries.add(BLOOD_GEM);
                 entries.add(EMERALD_ESSENCE);

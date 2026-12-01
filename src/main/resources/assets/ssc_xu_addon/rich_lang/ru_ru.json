@@ -547,6 +547,10 @@
 
   "entity.ssc_xu_addon.soul_wolf_minion": ["Волк душ"],
 
+  "item.ssc_xu_addon.super_morphscale_core": [
+    "Super Morphscale Core"
+  ],
+
   "text.ssc_xu_addon.config.title": "SSC Xu Addon - Настройки",
   "text.autoconfig.ssc_xu_addon_custom.title": "SSC Xu Addon - Настройки игрока",
   "text.autoconfig.ssc_xu_addon_custom.option.enableFakeBlindPower": "Включить силу эффекта слепоты",

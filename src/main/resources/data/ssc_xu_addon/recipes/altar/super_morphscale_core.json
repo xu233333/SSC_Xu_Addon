@@ -1,0 +1,29 @@
+{
+  "type": "shape-shifter-curse:altar_shapeless",
+  "ingredients": [
+    {
+      "item": "shape-shifter-curse:morphscale_core"
+    },
+    {
+      "item": "ssc_xu_addon:wind_gem"
+    },
+    {
+      "item": "ssc_xu_addon:fire_gem"
+    },
+    {
+      "item": "ssc_xu_addon:water_gem"
+    },
+    {
+      "item": "ssc_xu_addon:ground_gem"
+    }
+  ],
+  "result": {
+    "item": "ssc_xu_addon:super_morphscale_core",
+    "count": 1
+  },
+  "time": 800,
+  "fuel_cost": 32,
+  "catalyst": {
+    "item": "shape-shifter-curse:morphscale_catalyst_core"
+  }
+}
